@@ -108,7 +108,7 @@ figure figcaption { color: var(--text-muted); font-size: 0.9rem; margin-top: 8px
 .ext-shot { max-width: 380px; margin: 0 auto; }
 
 /* Guide pages */
-.doc { display: grid; gap: 32px; padding: 40px 0 64px; }
+.doc { display: grid; gap: 32px; padding-top: 40px; padding-bottom: 64px; }
 @media (min-width: 960px) { .doc { grid-template-columns: 220px minmax(0, 1fr); } .toc { position: sticky; top: 84px; align-self: start; } }
 .toc { font-size: 0.92rem; }
 .toc strong { display: block; margin-bottom: 8px; color: var(--text-muted); text-transform: uppercase; font-size: 0.78rem; letter-spacing: 0.06em; }
