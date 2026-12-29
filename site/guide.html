@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Guide – Bignall Offer Links Add-ons</title>
+	<meta name="description" content="What each Offer Links add-on does, how to set it up, and which network rules to check.">
+	<meta property="og:title" content="Guide – Bignall Offer Links Add-ons">
+	<meta property="og:description" content="What each Offer Links add-on does, how to set it up, and which network rules to check.">
+	<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+	<div class="wrap">
+		<a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="28" height="28"> Offer Links Add-ons</a>
+		<nav class="nav" aria-label="Main">
+			<a href="index.html">Home</a>
+			<a href="guide.html" aria-current="page">Guide</a>
+			<a href="https://github.com/bignall/bignall-offer-links-add-ons/releases/latest">Download</a>
+			<a href="https://bignall.github.io/bignall-offer-links/">Offer Links</a>
+		</nav>
+	</div>
+</header>
+<main id="main">
+<div class="wrap doc">
+	<nav class="toc" aria-label="On this page">
+		<strong>On this page</strong>
+		<ol>
+			<li><a href="#what">What it does</a></li>
+			<li><a href="#rules">Check the rules first</a></li>
+			<li><a href="#install">Install the plugin</a></li>
+			<li><a href="#names">Product names</a></li>
+			<li><a href="#extension">Browser extension</a></li>
+			<li><a href="#connect">Connect the extension</a></li>
+			<li><a href="#use">Use the extension</a></li>
+			<li><a href="#privacy">Permissions and privacy</a></li>
+			<li><a href="#trouble">Troubleshooting</a></li>
+			<li><a href="#uninstall">Uninstalling</a></li>
+		</ol>
+	</nav>
+	<article class="prose">
+		<h1>Guide</h1>
+		<p class="lead">What each add-on does, what to check before you use it, and how to set it up.</p>
+
+		<h2 id="what">What it does</h2>
+		<p>Some networks don't give affiliates a way to list the products they promote. These add-ons get the details from the network's web pages instead. For now, they work with JVZoo.</p>
+		<table class="plain">
+			<tr><th>Product names</th><td>Part of the plugin. When you add a JVZoo link without a name, your site loads the product's public JVZoo page and reads the name from its title.</td></tr>
+			<tr><th>Browser extension</th><td>While you're signed in to JVZoo, reads the products and your affiliate links from the page you're looking at, and sends them to your site as links.</td></tr>
+		</table>
+
+		<h2 id="rules">Check the rules first</h2>
+		<div class="note"><p><strong>JVZoo's terms don't allow this without its written permission.</strong> Section 10 of its <a href="https://www.jvzoo.com/terms">terms</a> bans automated reading of its site, and that covers both add-ons. JVZoo could act on your affiliate account for it. Ask JVZoo for permission first, or decide whether you accept that risk.</p></div>
+		<p>If you'd rather not, Offer Links works without these add-ons: paste your JVZoo links as <code>Name | URL</code>. These add-ons aren't affiliated with or endorsed by JVZoo.</p>
+
+		<h2 id="install">Install the plugin</h2>
+		<ol>
+			<li>Install and activate <a href="https://bignall.github.io/bignall-offer-links/">Bignall Offer Links</a>, version 0.7.0 or newer.</li>
+			<li>Download <strong>bignall-offer-links-add-ons-x.y.z.zip</strong> from the <a href="https://github.com/bignall/bignall-offer-links-add-ons/releases/latest">latest release</a>.</li>
+			<li>In WordPress, go to <strong>Plugins → Add Plugin → Upload Plugin</strong>, choose the zip, and activate it.</li>
+		</ol>
+		<p>It isn't on WordPress.org, so WordPress won't tell you about new versions. To update, download the new zip and upload it the same way.</p>
+
+		<h2 id="names">Product names</h2>
+		<ol>
+			<li>Open <strong>Offer Links → Add-ons</strong>.</li>
+			<li>Tick JVZoo under <strong>Product names</strong> and save.</li>
+			<li>Add JVZoo links as usual under <strong>Import Offers → Paste links</strong>. You can leave the names out.</li>
+		</ol>
+		<p>A name you type is always kept, and nothing is looked up for it. Up to 25 names are looked up at a time, and each is remembered for a week. If a name can't be read, the link is called "JVZoo product" and its number, as it is without the add-on. Links you already have aren't changed.</p>
+		<p>This also works when you import JVZoo offers with Affiliate Tools for Recommendation Shelf.</p>
+
+		<h2 id="extension">Browser extension</h2>
+		<p>You can use the extension with or without the add-ons plugin, but your site needs Bignall Offer Links.</p>
+		<ol>
+			<li>Download <strong>bignall-offer-links-add-ons-extension-x.y.z.zip</strong> from the <a href="https://github.com/bignall/bignall-offer-links-add-ons/releases/latest">latest release</a> and unzip it. Keep the folder: the browser runs the extension from it.</li>
+			<li>In Chrome, Edge or Brave, open <code>chrome://extensions</code> and turn on <strong>Developer mode</strong>.</li>
+			<li>Click <strong>Load unpacked</strong> and choose the unzipped folder, then pin the extension to your toolbar.</li>
+		</ol>
+		<p>If you have the older extension that came with Offer Links, remove it. This one replaces it, and needs your site's details entered again.</p>
+
+		<h2 id="connect">Connect the extension</h2>
+		<ol>
+			<li>In WordPress, open <strong>Users → Profile</strong> and scroll to <strong>Application Passwords</strong>. Enter a name such as "Offer Links extension", click <strong>Add Application Password</strong> and copy the password. Your site needs HTTPS for this.</li>
+			<li>Click the extension, choose <strong>Settings</strong>, and enter your site address, WordPress user name and that password.</li>
+			<li>Click <strong>Save &amp; test connection</strong>. Your browser asks to let the extension access your site. Allow it, and you'll see "Connected to … as …".</li>
+		</ol>
+
+		<h2 id="use">Use the extension</h2>
+		<ol>
+			<li>Sign in to JVZoo and open <strong>Affiliates → Approved Products</strong>.</li>
+			<li>Click the extension, then <strong>Scan this page</strong>. If your list has several pages, scan each one. Products collect in the extension until you send them.</li>
+			<li>Untick anything you don't want and fix any names.</li>
+			<li>Click <strong>Create cloaked links</strong>. Each result shows its cloaked URL with a Copy button. Products already on your site are reported as "already there", never added twice.</li>
+		</ol>
+		<p>It reads JVZoo's own "Get Link" boxes, which hold each product's name and your link. If a page has none, it looks for your affiliate links elsewhere on the page, or builds them from the product numbers and your affiliate ID. Links under anyone else's affiliate ID are ignored.</p>
+
+		<h2 id="privacy">Permissions and privacy</h2>
+		<table class="plain">
+			<tr><th>Product names</th><td>Your site sends JVZoo the product's number, as part of the page address. Like any request WordPress makes, it also gives your site's address. Nothing about your visitors is sent.</td></tr>
+			<tr><th>jvzoo.com</th><td>The extension reads the page you're on, only when you click <strong>Scan this page</strong>.</td></tr>
+			<tr><th>Your site</th><td>The extension sends links to it. It asks for access when you save Settings, only for the address you enter.</td></tr>
+			<tr><th>Storage</th><td>The extension keeps your settings, and the products you've scanned in this browser session. The Application Password stays in this browser, and you can revoke it from your WordPress profile at any time.</td></tr>
+		</table>
+
+		<h2 id="trouble">Troubleshooting</h2>
+		<ul>
+			<li><strong>Links are still called "JVZoo product":</strong> check that JVZoo is ticked under <strong>Offer Links → Add-ons</strong>. JVZoo may also have been slow or blocked your site: rename the link yourself.</li>
+			<li><strong>"Not signed in":</strong> check the user name and Application Password, and that your site uses HTTPS.</li>
+			<li><strong>"Plugin wasn't found":</strong> make sure Bignall Offer Links is active.</li>
+			<li><strong>"Found products but none of your links":</strong> enter your JVZoo affiliate ID in the extension's Settings. It's the first number in your JVZoo links: <code>jvzoo.com/c/<strong>12345</strong>/67890</code>.</li>
+			<li><strong>Nothing found on your Approved Products page:</strong> JVZoo may have changed its page. <a href="https://github.com/bignall/bignall-offer-links-add-ons/issues">Open an issue</a> and say what the page looks like. Everyone can read issues, so don't post anything private.</li>
+		</ul>
+
+		<h2 id="uninstall">Uninstalling</h2>
+		<p>Deleting the plugin removes its settings and the names it remembered. Your links stay in Offer Links. Remove the extension from <code>chrome://extensions</code>, and revoke its Application Password in your WordPress profile.</p>
+	</article>
+</div>
+</main>
+<footer class="site-footer">
+	<div class="wrap">
+		<p>Bignall Offer Links Add-ons · GPL-2.0-or-later · Not affiliated with or endorsed by any network</p>
+		<p>By <a href="https://rosinabignall.com/">Rosina Bignall</a> · <a href="https://github.com/bignall/bignall-offer-links-add-ons">Source on GitHub</a></p>
+	</div>
+</footer>
+</body>
+</html>

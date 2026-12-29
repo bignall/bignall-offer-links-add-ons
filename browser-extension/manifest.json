@@ -1,0 +1,28 @@
+{
+	"manifest_version": 3,
+	"name": "Offer Links Add-ons",
+	"version": "0.3.0",
+	"description": "Sends the products you're approved to promote to your WordPress site as links. Works with the Bignall Offer Links plugin.",
+	"permissions": [
+		"activeTab",
+		"scripting",
+		"storage"
+	],
+	"host_permissions": [
+		"https://www.jvzoo.com/*",
+		"https://jvzoo.com/*"
+	],
+	"optional_host_permissions": [
+		"https://*/*",
+		"http://*/*"
+	],
+	"action": {
+		"default_title": "Offer Links Add-ons",
+		"default_popup": "popup.html"
+	},
+	"options_ui": {
+		"page": "options.html",
+		"open_in_tab": true
+	},
+	"minimum_chrome_version": "102"
+}
